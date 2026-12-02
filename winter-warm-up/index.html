@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XRTKPJ48LP"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-XRTKPJ48LP');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bring Warmth Home — UHOA Winter Warm-Up 2026</title>
+<meta name="description" content="UHOA Winter Warm-Up 2026 — a direct street-outreach campaign putting winter gear, hygiene kits, and food into the hands of veterans experiencing homelessness in the Atlanta area. $5,000 goal. Every dollar hits the street.">
+<meta property="og:site_name" content="Unsung Heroes of America">
+<meta property="og:title" content="Bring Warmth Home — UHOA Winter Warm-Up 2026">
+<meta property="og:description" content="Winter gear and essentials for veterans experiencing homelessness this winter. A direct street-outreach campaign by Unsung Heroes of America. $5,000 goal.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.unsungheroesofamerica.org/winter-warm-up/">
+<meta property="og:image" content="https://www.unsungheroesofamerica.org/winter-warm-up/hero.png">
+<meta property="og:image:width" content="1700">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="UHOA Winter Warm-Up 2026 — Bring Warmth Home. Hands exchanging winter supplies at night with Atlanta skyline.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bring Warmth Home — UHOA Winter Warm-Up 2026">
+<meta name="twitter:description" content="Winter gear and essentials for veterans experiencing homelessness this winter. $5,000 goal — every dollar hits the street.">
+<meta name="twitter:image" content="https://www.unsungheroesofamerica.org/winter-warm-up/hero.png">
+<link rel="canonical" href="https://www.unsungheroesofamerica.org/winter-warm-up/">
+<link rel="icon" type="image/png" href="/logo_nav.png">
+<link rel="stylesheet" href="/css/style.css">
+<style>
+/* Winter Warm-Up page-specific styles. Uses site tokens from /css/style.css */
+.wwu-hero{position:relative;padding:0;margin:0;background:#2A1A4D;overflow:hidden;}
+.wwu-hero-img{display:block;width:100%;height:auto;max-height:540px;object-fit:cover;object-position:center;}
+.wwu-hero-caption{background:#0d2340;color:#e8edf5;padding:18px 20px;text-align:center;font-size:.95rem;border-top:3px solid #D9A521;border-bottom:3px solid #D9A521;letter-spacing:.3px;}
+.wwu-hero-caption strong{color:#D9A521;}
+
+/* Progress bar for $5K goal */
+.goal-card{background:var(--white);border:1px solid var(--border);border-left:5px solid #D9A521;border-radius:var(--radius);padding:28px 24px;box-shadow:var(--shadow);text-align:center;margin:26px auto 0;max-width:720px;}
+.goal-amount{font-size:2.6rem;font-weight:800;color:var(--navy);line-height:1;margin:0 0 4px;}
+.goal-label{color:var(--text-light);font-size:.95rem;margin:0 0 18px;letter-spacing:.3px;text-transform:uppercase;}
+.goal-track{width:100%;height:14px;background:#efe6d9;border-radius:999px;overflow:hidden;position:relative;}
+.goal-fill{height:100%;background:linear-gradient(90deg,#D9A521 0%,#e8b84a 100%);width:0%;transition:width 1s ease;border-radius:999px;}
+.goal-meta{display:flex;justify-content:space-between;color:var(--text-light);font-size:.82rem;margin-top:8px;}
+
+/* Three Ways to Give grid (reused from donate pattern) */
+.wwu-ways-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:10px;}
+@media (max-width:960px){.wwu-ways-grid{grid-template-columns:1fr;}}
+.wwu-way{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:28px 24px;box-shadow:var(--shadow);position:relative;}
+.wwu-way.wwu-featured{border:2px solid #D9A521;box-shadow:0 10px 30px rgba(61,31,109,.13);}
+.wwu-way-badge{position:absolute;top:-14px;left:24px;background:#D9A521;color:#2A1A4D;font-size:.72rem;font-weight:800;letter-spacing:.8px;padding:5px 12px;border-radius:999px;}
+.wwu-way h3{color:var(--navy);margin:0 0 8px;font-size:1.25rem;}
+.wwu-way p{color:var(--text-light);flex:1;margin:0 0 18px;font-size:.95rem;}
+.wwu-way .btn{width:100%;}
+.wwu-way-callout{background:#fff7e3;border:1px dashed #D9A521;padding:10px 12px;border-radius:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85rem;color:var(--navy);text-align:center;margin:0 0 14px;}
+
+/* Impact breakdown grid */
+.wwu-impact{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:18px;}
+@media (max-width:980px){.wwu-impact{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:460px){.wwu-impact{grid-template-columns:1fr;}}
+.wwu-impact-item{background:var(--white);border:1px solid var(--border);border-top:5px solid #D9A521;border-radius:var(--radius);padding:18px 14px;box-shadow:var(--shadow);text-align:center;}
+.wwu-impact-dollar{font-size:1.6rem;font-weight:800;color:var(--navy);margin:0 0 4px;}
+.wwu-impact-what{font-size:.85rem;color:var(--text-light);line-height:1.35;}
+
+/* Share row */
+.wwu-share{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px;}
+.wwu-share a{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;background:#0d2340;color:#e8edf5;text-decoration:none;font-size:.88rem;font-weight:600;border:1px solid #1e3a5c;transition:background .2s;}
+.wwu-share a:hover{background:#D9A521;color:#2A1A4D;border-color:#D9A521;}
+
+/* Story section */
+.wwu-story p{font-size:1.02rem;line-height:1.65;}
+.wwu-story ul{line-height:1.7;}
+.wwu-story li strong{color:var(--navy);}
+.wwu-why{background:#fff7e3;border-left:5px solid #D9A521;padding:20px 24px;border-radius:0 12px 12px 0;margin:24px 0;}
+.wwu-why p{margin:0;font-style:italic;color:var(--navy);}
+
+/* Section tightening */
+.wwu-section{padding:48px 0;}
+.wwu-section-tight{padding:30px 0;}
+</style>
+</head>
+<body>
+
+<!-- SITEWIDE SCROLLING BONFIRE MARQUEE (must match other pages) -->
+<style>
+.uhoa-marquee-bar { display:block; background:linear-gradient(90deg,#D9A521 0%,#e8b84a 50%,#D9A521 100%); color:#2A1A4D; text-decoration:none; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-weight:700; font-size:.95rem; letter-spacing:.3px; border-bottom:3px solid #2A1A4D; overflow:hidden; white-space:nowrap; }
+.uhoa-marquee-track { display:inline-block; padding:14px 0; animation:uhoaMarquee 36s linear infinite; will-change:transform; }
+.uhoa-marquee-bar:hover .uhoa-marquee-track, .uhoa-marquee-bar:focus-visible .uhoa-marquee-track { animation-play-state:paused; }
+.uhoa-marquee-item { padding:0 60px; }
+@media (prefers-reduced-motion: reduce) { .uhoa-marquee-track { animation: none; padding-left: 20px; } }
+@keyframes uhoaMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+</style>
+<a href="https://www.bonfire.com/store/unsung-heroes-of-america-store/" target="_blank" rel="noopener" class="uhoa-marquee-bar" aria-label="Shop UHOA merchandise on Bonfire — opens in a new tab">
+<div class="uhoa-marquee-track">
+<span class="uhoa-marquee-item">🎖️ GET YOUR UHOA GEAR — Rep the Mission. Fund Veteran Housing. 💜 🇺🇸 Tees · Hoodies · Drinkware &amp; More — SHOP NOW →</span>
+<span class="uhoa-marquee-item">🎖️ GET YOUR UHOA GEAR — Rep the Mission. Fund Veteran Housing. 💜 🇺🇸 Tees · Hoodies · Drinkware &amp; More — SHOP NOW →</span>
+<span class="uhoa-marquee-item">🎖️ GET YOUR UHOA GEAR — Rep the Mission. Fund Veteran Housing. 💜 🇺🇸 Tees · Hoodies · Drinkware &amp; More — SHOP NOW →</span>
+<span class="uhoa-marquee-item">🎖️ GET YOUR UHOA GEAR — Rep the Mission. Fund Veteran Housing. 💜 🇺🇸 Tees · Hoodies · Drinkware &amp; More — SHOP NOW →</span>
+</div>
+</a>
+
+<!-- SITE NAV -->
+<header class="site-header">
+<nav class="container nav-inner" aria-label="Main navigation">
+<a href="/index.html" class="nav-logo" aria-label="Unsung Heroes of America home">
+<div class="nav-logo-mark"><img src="/logo_nav.png" alt="UHOA Logo"></div>
+<div class="nav-logo-text">
+<strong>Unsung Heroes</strong>
+<span>of America, Inc.</span>
+</div>
+</a>
+<button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+<span></span><span></span><span></span>
+</button>
+<ul class="nav-links">
+<li><a href="/index.html">Home</a></li>
+<li><a href="/about.html">About</a></li>
+<li><a href="/programs.html">Programs</a></li>
+<li><a href="/impact.html">Impact</a></li>
+<li><a href="/partners.html">Partners</a></li>
+<li><a href="/resources.html">Resources</a></li>
+<li><a href="/get-help.html">Get Help</a></li>
+<li><a href="/volunteer.html">Volunteer</a></li>
+<li><a href="/contact.html">Contact</a></li>
+<li><a href="https://www.bonfire.com/store/unsung-heroes-of-america-store/" target="_blank" rel="noopener" style="color:#D9A521;font-weight:700;">Merch</a></li>
+<li class="nav-donate"><a href="/donate.html" aria-current="page">Donate</a></li>
+</ul>
+</nav>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="wwu-hero" aria-label="Winter Warm-Up 2026 hero">
+<img src="hero.png" alt="UHOA Winter Warm-Up 2026 — Bring Warmth Home. Hands exchanging winter supplies on a cold Atlanta street." class="wwu-hero-img">
+<div class="wwu-hero-caption">
+<strong>UHOA Winter Warm-Up 2026</strong> · A direct street-outreach campaign for veterans experiencing homelessness in Atlanta · $5,000 goal
+</div>
+</section>
+
+<!-- GOAL CARD -->
+<section class="wwu-section-tight">
+<div class="container">
+<div class="goal-card">
+<p class="goal-amount">$5,000</p>
+<p class="goal-label">Winter Warm-Up 2026 Goal</p>
+<div class="goal-track"><div class="goal-fill" style="width:0%;" id="goalFill"></div></div>
+<div class="goal-meta"><span>Every dollar hits the street.</span><span>Help us reach our goal</span></div>
+</div>
+</div>
+</section>
+
+<!-- STORY -->
+<section class="section wwu-section wwu-story" aria-labelledby="story-title">
+<div class="container" style="max-width:820px;">
+<h1 id="story-title" style="color:var(--navy);text-align:center;margin-bottom:28px;">Right now, there are veterans sleeping outside in Atlanta.</h1>
+<p>They served this country. They came home. And this winter, they are trying to make it through the cold with whatever they can carry.</p>
+<p><strong>Unsung Heroes of America (UHOA)</strong> is a veteran-led 501(c)(3) built to change that — one bag of supplies, one night, one neighbor at a time. Our <strong>Winter Warm-Up 2026</strong> is a direct street-outreach campaign: we take the funds you give, buy real cold-weather gear and essentials, and put them directly into the hands of veterans experiencing homelessness across the Atlanta area.</p>
+
+<h2 style="color:var(--navy);margin-top:36px;">What your $5,000 will fund</h2>
+<ul>
+<li><strong>Winter gear</strong> — hats, gloves, hand warmers, thermal socks, scarves, beanies, emergency blankets</li>
+<li><strong>Hygiene kits</strong> — toothbrush, toothpaste, deodorant, wipes, soap, razors</li>
+<li><strong>Non-perishable food</strong> — protein bars, pull-tab canned goods, trail mix, bottled water</li>
+<li><strong>Day-to-day essentials</strong> — flashlights, batteries, hand sanitizer, first-aid basics</li>
+<li><strong>Outreach bags</strong> — durable totes so veterans can carry it all</li>
+</ul>
+
+<div class="wwu-why">
+<p>Why outreach, not just an event? A one-day giveaway helps a room full of people for an afternoon. Street outreach gets supplies to the veteran sleeping behind a gas station tonight, and the one at the bus stop tomorrow night. We go where the need is — and the need does not wait for a holiday.</p>
+</div>
+</div>
+</section>
+
+<!-- IMPACT BREAKDOWN -->
+<section class="section wwu-section-tight" aria-labelledby="impact-title">
+<div class="container">
+<h2 id="impact-title" style="color:var(--navy);text-align:center;">Your $5,000 at work</h2>
+<div class="wwu-impact">
+<div class="wwu-impact-item"><p class="wwu-impact-dollar">$1,800</p><p class="wwu-impact-what">Winter gear for ~60 veterans</p></div>
+<div class="wwu-impact-item"><p class="wwu-impact-dollar">$1,200</p><p class="wwu-impact-what">~80 hygiene kits</p></div>
+<div class="wwu-impact-item"><p class="wwu-impact-dollar">$1,000</p><p class="wwu-impact-what">Non-perishable food</p></div>
+<div class="wwu-impact-item"><p class="wwu-impact-dollar">$600</p><p class="wwu-impact-what">Essentials + outreach bags</p></div>
+<div class="wwu-impact-item"><p class="wwu-impact-dollar">$400</p><p class="wwu-impact-what">Transportation &amp; distribution</p></div>
+</div>
+</div>
+</section>
+
+<!-- THREE WAYS TO GIVE -->
+<section class="section wwu-section" id="give" aria-labelledby="give-title">
+<div class="container">
+<h2 id="give-title" style="color:var(--navy);text-align:center;">Three ways to fund Winter Warm-Up</h2>
+<p style="text-align:center;color:var(--text-light);max-width:680px;margin:0 auto 28px;">Pick the path that works for you. All three route to UHOA and fund the same outreach.</p>
+
+<div class="wwu-ways-grid">
+
+<!-- PAYPAL -->
+<div class="wwu-way">
+<h3>💛 Give directly via PayPal</h3>
+<p>One-time or monthly gift. Secure checkout through PayPal — no account required. Tax-deductible to the fullest extent allowed by law.</p>
+<a class="btn btn-primary" href="https://www.paypal.com/ncp/payment/QFEEW46C7TG6L" target="_blank" rel="noopener" data-donate data-cadence="one_time" data-tier="paypal">Give via PayPal →</a>
+</div>
+
+<!-- BENEVITY - FEATURED -->
+<div class="wwu-way wwu-featured">
+<span class="wwu-way-badge">EMPLOYER MATCH</span>
+<h3>💼 Give through your workplace</h3>
+<p>If your employer matches donations (Fortune 1000 and many mid-sized employers do), your gift to UHOA can be matched 1:1 or more through Benevity.</p>
+<div class="wwu-way-callout">Cause ID 840-473982494</div>
+<a class="btn btn-primary" href="https://causes.benevity.org/content/unsung-heroes-america-inc" target="_blank" rel="noopener" data-donate data-cadence="workplace_match" data-tier="benevity">Give via Benevity →</a>
+</div>
+
+<!-- BONFIRE MERCH -->
+<div class="wwu-way">
+<h3>🔥 Shop to support</h3>
+<p>Every tee, hoodie, cap, beanie, or mug from our Bonfire store sends proceeds to UHOA's veteran housing and outreach work. Rep the mission.</p>
+<a class="btn btn-primary" href="https://www.bonfire.com/store/unsung-heroes-of-america-store/" target="_blank" rel="noopener" data-donate data-cadence="merch" data-tier="bonfire">Shop UHOA merch →</a>
+</div>
+
+</div>
+
+<p style="text-align:center;margin-top:22px;color:var(--text-light);font-size:.9rem;">
+<strong>Not sure your employer offers workplace giving?</strong> Most Fortune 1000 companies, federal agencies, and many mid-sized employers run portals powered by Benevity, YourCause, or similar — often with automatic matching. If you can't find UHOA, <a href="mailto:info@unsungheroesofamerica.org?subject=Workplace%20giving%20question%20-%20Winter%20Warm-Up">email us</a> and we will send your HR or giving team the request to add UHOA.
+</p>
+</div>
+</section>
+
+<!-- SHARE -->
+<section class="section wwu-section-tight" aria-labelledby="share-title">
+<div class="container" style="text-align:center;">
+<h2 id="share-title" style="color:var(--navy);">Share the campaign</h2>
+<p style="color:var(--text-light);max-width:620px;margin:0 auto 10px;">One share reaches people we will never meet. Help put warmth in another veteran's hands this week.</p>
+<div class="wwu-share">
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.unsungheroesofamerica.org%2Fwinter-warm-up%2F" target="_blank" rel="noopener" aria-label="Share on Facebook">Share on Facebook</a>
+<a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.unsungheroesofamerica.org%2Fwinter-warm-up%2F&amp;text=Bring%20Warmth%20Home%20%E2%80%94%20UHOA%20Winter%20Warm-Up%202026.%20Help%20put%20winter%20gear%20in%20the%20hands%20of%20veterans%20sleeping%20outside%20in%20Atlanta.%20%F0%9F%87%BA%F0%9F%87%B8" target="_blank" rel="noopener" aria-label="Share on X / Twitter">Share on X</a>
+<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.unsungheroesofamerica.org%2Fwinter-warm-up%2F" target="_blank" rel="noopener" aria-label="Share on LinkedIn">Share on LinkedIn</a>
+<a href="mailto:?subject=Bring%20Warmth%20Home%20%E2%80%94%20UHOA%20Winter%20Warm-Up%202026&amp;body=Right%20now%20there%20are%20veterans%20sleeping%20outside%20in%20Atlanta.%20UHOA%20is%20putting%20winter%20gear%20and%20essentials%20in%20their%20hands%20this%20winter.%20%245%2C000%20goal%20%E2%80%94%20every%20dollar%20hits%20the%20street.%0A%0Ahttps%3A%2F%2Fwww.unsungheroesofamerica.org%2Fwinter-warm-up%2F" aria-label="Share by email">Share by email</a>
+</div>
+</div>
+</section>
+
+<!-- CLOSING CTA STRIP -->
+<section style="background:#2A1A4D;color:#fff;padding:40px 20px;text-align:center;">
+<div class="container" style="max-width:780px;">
+<h2 style="color:#D9A521;margin:0 0 10px;">Thank you for standing with us.</h2>
+<p style="font-size:1.05rem;margin:0 0 18px;">Every dollar hits the street. No veteran left outside.</p>
+<p style="font-size:.9rem;opacity:.85;margin:0;">— Jermaine Bullard Sr., Founder &amp; Executive Director · U.S. Army veteran · Three Iraq deployments</p>
+</div>
+</section>
+
+</main>
+
+<!-- TRUST BAR -->
+<div class="trust-bar" style="background:#0d2340;border-top:3px solid #FFC72C;color:#e8edf5;padding:16px 20px;font-size:.85rem;letter-spacing:.3px;">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 18px;text-align:center;">
+<span>🇺🇸&nbsp;501(c)(3) Public Charity</span>
+<span style="color:#FFC72C;">•</span>
+<span>EIN 47-3982494</span>
+<span style="color:#FFC72C;">•</span>
+<span>🏅&nbsp;Candid 2026 Gold Seal</span>
+<span style="color:#FFC72C;">•</span>
+<span>💼&nbsp;Verified on Benevity Causes</span>
+<span style="color:#FFC72C;">•</span>
+<span>🏛️&nbsp;SAM.gov · UEI VSDWZLFV1984</span>
+<span style="color:#FFC72C;">•</span>
+<span>🤝&nbsp;Member, DeKalb Chamber</span>
+</div>
+</div>
+
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<div class="footer-logo"><div class="logo-mark"><img src="/logo_footer.png" alt="UHOA Logo"></div><div class="logo-name">Unsung Heroes of America, Inc.</div></div>
+<p>Empowering veterans experiencing homelessness on their journey to stability and success through comprehensive support services in the Atlanta area.</p>
+<p class="ein">EIN: 47-3982494 · 501(c)(3) Public Charity</p>
+</div>
+<div class="footer-col"><h3>Navigate</h3><ul>
+<li><a href="/index.html">Home</a></li><li><a href="/about.html">About Us</a></li>
+<li><a href="/programs.html">Programs &amp; Services</a></li>
+<li><a href="/housing-project.html">Housing Project</a></li>
+<li><a href="/impact.html">Impact &amp; Transparency</a></li>
+<li><a href="/partners.html">Partners &amp; Affiliations</a></li><li><a href="/get-help.html">Get Help</a></li>
+<li><a href="/volunteer.html">Volunteer</a></li><li><a href="/donate.html">Donate</a></li>
+<li><a href="/contact.html">Contact</a></li>
+</ul></div>
+<div class="footer-col"><h3>Resources</h3><ul>
+<li><a href="/resources.html">Veteran Resource Guide</a></li>
+<li><a href="/get-help.html">Veterans Resources &amp; Get Help</a></li>
+<li><a href="/programs.html">All Programs</a></li>
+</ul></div>
+<div class="footer-col"><h3>Contact Us</h3>
+<div class="footer-contact-item"><span class="icon">📞</span><a href="tel:+14705100392">(470) 510-0392</a></div>
+<div class="footer-contact-item"><span class="icon">✉️</span><a href="mailto:info@unsungheroesofamerica.org">info@unsungheroesofamerica.org</a></div>
+<div class="footer-contact-item"><span class="icon">📍</span><span>3133 Maple Dr., Ste 240 PMB2020, Atlanta, GA 30305</span></div>
+</div>
+</div>
+<div class="footer-bottom"><p>&copy; 2026 Unsung Heroes of America. All rights reserved. | <a href="/privacy.html" style="color:inherit;">Privacy Policy</a></p></div>
+</div>
+</footer>
+
+<script src="/js/main.js"></script>
+<script>
+/* Goal fill — static visual at 0% until a real tracker is wired.
+Animates on page load so the bar feels alive. */
+window.addEventListener('load', function () {
+  var fill = document.getElementById('goalFill');
+  if (fill) { setTimeout(function(){ fill.style.width = '0%'; }, 100); }
+});
+
+/* GA4 outbound tracking (mirrors donate.html pattern) */
+(function () {
+  function track(name, params) {
+    if (typeof window.gtag === 'function') {
+      params.transport_type = 'beacon';
+      window.gtag('event', name, params);
+    }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a') : null;
+    if (!a) return;
+    if (a.hasAttribute('data-donate')) {
+      track('donate_click_out', { tier: a.getAttribute('data-tier') || 'one_time', cadence: a.getAttribute('data-cadence') || 'one_time', campaign: 'winter_warm_up_2026' });
+    }
+  });
+})();
+</script>
+</body>
+</html>
