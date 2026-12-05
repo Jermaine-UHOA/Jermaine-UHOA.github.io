@@ -41,7 +41,7 @@ gtag('config', 'G-XRTKPJ48LP');
 .goal-amount{font-size:2.6rem;font-weight:800;color:var(--navy);line-height:1;margin:0 0 4px;}
 .goal-label{color:var(--text-light);font-size:.95rem;margin:0 0 18px;letter-spacing:.3px;text-transform:uppercase;}
 .goal-track{width:100%;height:14px;background:#efe6d9;border-radius:999px;overflow:hidden;position:relative;}
-.goal-fill{height:100%;background:linear-gradient(90deg,#D9A521 0%,#e8b84a 100%);width:0%;transition:width 1s ease;border-radius:999px;}
+.goal-fill{height:100%;background:linear-gradient(90deg,#3D1F6D 0%,#542d91 50%,#6b3cb5 100%);width:0%;transition:width 1.4s ease;border-radius:999px;box-shadow:0 0 12px rgba(84,45,145,.5);}
 .goal-meta{display:flex;justify-content:space-between;color:var(--text-light);font-size:.82rem;margin-top:8px;}
 
 /* Three Ways to Give grid (reused from donate pattern) */
@@ -147,10 +147,10 @@ gtag('config', 'G-XRTKPJ48LP');
 <section class="wwu-section-tight">
 <div class="container">
 <div class="goal-card">
-<p class="goal-amount">$5,000</p>
+<p class="goal-amount"><span style="color:#542d91;">$130</span> <span style="font-size:1.3rem;color:var(--text-light);font-weight:600;">raised of $5,000</span></p>
 <p class="goal-label">Winter Warm-Up 2026 Goal</p>
-<div class="goal-track"><div class="goal-fill" style="width:0%;" id="goalFill"></div></div>
-<div class="goal-meta"><span>Every dollar hits the street.</span><span>Help us reach our goal</span></div>
+<div class="goal-track"><div class="goal-fill" style="width:2.6%;" id="goalFill" data-progress="2.6"></div></div>
+<div class="goal-meta"><span>Every dollar hits the street.</span><span><strong style="color:#542d91;">$4,870 to go</strong></span></div>
 </div>
 </div>
 </section>
@@ -306,11 +306,16 @@ gtag('config', 'G-XRTKPJ48LP');
 
 <script src="/js/main.js"></script>
 <script>
-/* Goal fill — static visual at 0% until a real tracker is wired.
-Animates on page load so the bar feels alive. */
+/* Goal fill — animates on page load from 0 to the data-progress value
+so the bar feels alive. Update the inline width and data-progress on the
+bar element when donations change. */
 window.addEventListener('load', function () {
   var fill = document.getElementById('goalFill');
-  if (fill) { setTimeout(function(){ fill.style.width = '0%'; }, 100); }
+  if (fill) {
+    var target = fill.getAttribute('data-progress') || '0';
+    fill.style.width = '0%';
+    setTimeout(function(){ fill.style.width = target + '%'; }, 150);
+  }
 });
 
 /* GA4 outbound tracking (mirrors donate.html pattern) */
